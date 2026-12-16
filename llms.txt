@@ -1,0 +1,23 @@
+# CalculaFácil
+
+Ferramentas gratuitas em português (pt-BR), direto no navegador: salário líquido, 13º, férias, rescisão, FGTS, QR Code Pix, imagem e PDF. Tabelas INSS/IRRF de 2026.
+
+## Ferramentas
+- [Calculadora de Salário Líquido 2026 — INSS e IRRF](https://avigyani.com/calcula-facil/calculadora-salario-liquido.html): Calcule seu salário líquido de 2026 com desconto de INSS e IRRF atualizados, incluindo a redução do Imposto de Renda para quem ganha até R$ 7.350.
+- [Calculadora de 13º Salário 2026 — Primeira e Segunda Parcela](https://avigyani.com/calcula-facil/calculadora-decimo-terceiro.html): Calcule o 13º salário de 2026: valor total, primeira parcela sem descontos e segunda parcela com INSS e IRRF.
+- [Calculadora de Férias 2026 — Com Terço Constitucional](https://avigyani.com/calcula-facil/calculadora-ferias.html): Calcule quanto você recebe nas férias: valor dos dias de descanso, terço constitucional, venda de 10 dias (abono) e descontos de INSS e IRRF.
+- [Calculadora de Rescisão Trabalhista 2026 — Verbas Rescisórias](https://avigyani.com/calcula-facil/calculadora-rescisao.html): Estime sua rescisão: saldo de salário, aviso prévio, 13º proporcional, férias proporcionais e vencidas, FGTS e multa de 40%.
+- [Calculadora de FGTS 2026 — Depósito Mensal e Multa de 40%](https://avigyani.com/calcula-facil/calculadora-fgts.html): Calcule o depósito mensal de FGTS (8% do salário), o total acumulado no período e a multa rescisória de 40% ou 20%.
+- [Gerador de QR Code Pix — Copia e Cola Grátis](https://avigyani.com/calcula-facil/gerador-qr-code-pix.html): Gere QR Code Pix estático e código Pix copia e cola (BR Code/EMV) grátis, direto no navegador, sem cadastro.
+- [Calculadora de Idade — Anos, Meses e Dias Exatos](https://avigyani.com/calcula-facil/calculadora-idade.html): Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário.
+- [Calculadora de Porcentagem — Desconto, Aumento e Variação](https://avigyani.com/calcula-facil/calculadora-porcentagem.html): Calcule porcentagem de um valor, desconto, aumento percentual e variação entre dois valores, com exemplos em reais.
+- [Calculadora de IMC — Índice de Massa Corporal](https://avigyani.com/calcula-facil/calculadora-imc.html): Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde.
+- [Calculadora de Juros Compostos — Investimento com Aportes](https://avigyani.com/calcula-facil/calculadora-juros-compostos.html): Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês.
+- [Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG](https://avigyani.com/calcula-facil/comprimir-imagem.html): Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.
+- [Redimensionar Imagem Online — Mudar Largura e Altura em Pixels](https://avigyani.com/calcula-facil/redimensionar-imagem.html): Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.
+- [Juntar PDF Online — Combinar Vários PDFs em Um Só](https://avigyani.com/calcula-facil/juntar-pdf.html): Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.
+- [Imagem para PDF — Converter JPG e PNG em PDF](https://avigyani.com/calcula-facil/imagem-para-pdf.html): Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.
+- [Contador de Palavras e Caracteres Online](https://avigyani.com/calcula-facil/contador-de-palavras.html): Conte palavras, caracteres, frases e parágrafos de um texto e estime o tempo de leitura, em tempo real.
+- [Gerador de Senha Segura — Forte e Aleatória](https://avigyani.com/calcula-facil/gerador-de-senha.html): Gere senhas fortes e aleatórias com letras, números e símbolos, usando o gerador criptográfico do seu navegador.
+- [Conversor de Unidades — Comprimento, Peso e Temperatura](https://avigyani.com/calcula-facil/conversor-de-unidades.html): Converta metros, quilômetros, milhas, quilos, libras, Celsius e Fahrenheit de forma rápida e gratuita.
+- [Gerador de QR Code Grátis — Link, Texto e Wi-Fi](https://avigyani.com/calcula-facil/gerador-qr-code.html): Gere QR Code de link, texto, e-mail ou rede Wi-Fi grátis e baixe a imagem em PNG, sem cadastro e sem validade.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imagem para PDF — Converter JPG e PNG em PDF | CalculaFácil</title>
+<meta name="description" content="Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/imagem-para-pdf.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Imagem para PDF — Converter JPG e PNG em PDF">
+<meta property="og:description" content="Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/imagem-para-pdf.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Imagem para PDF — Converter JPG e PNG em PDF", "url": "https://avigyani.com/calcula-facil/imagem-para-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso converter várias imagens de uma vez?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Selecione todas as imagens e cada uma vira uma página do PDF, na ordem de seleção."}}, {"@type": "Question", "name": "A qualidade da imagem é mantida?", "acceptedAnswer": {"@type": "Answer", "text": "As imagens são incorporadas em alta qualidade, ajustadas para caber na página A4 sem corte."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/imagem-e-pdf.html">Imagem e PDF</a></p>
+<h1>Imagem para PDF — Converter JPG e PNG em PDF</h1>
+<section class="tool" aria-label="Ferramenta"><label>Imagens<input id="arqs" type="file" accept="image/*" multiple></label>
+<button type="button" class="btn" onclick="calc()">Converter</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Transforme fotos de documentos, recibos e trabalhos em um PDF organizado: selecione as imagens e baixe um PDF com uma imagem por página, ajustada ao tamanho A4.</p><p>O processamento é local, no seu navegador — suas imagens não são enviadas para nenhum servidor.</p>
+<h2>Como usar</h2><ol><li>Selecione uma ou mais imagens.</li><li>Clique em Converter.</li><li>Baixe o PDF gerado.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Posso converter várias imagens de uma vez?</summary><p>Sim. Selecione todas as imagens e cada uma vira uma página do PDF, na ordem de seleção.</p></details><details><summary>A qualidade da imagem é mantida?</summary><p>As imagens são incorporadas em alta qualidade, ajustadas para caber na página A4 sem corte.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="comprimir-imagem.html"><h3>Comprimir Imagem Online</h3><p>Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.</p></a><a class="card" href="redimensionar-imagem.html"><h3>Redimensionar Imagem Online</h3><p>Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.</p></a><a class="card" href="juntar-pdf.html"><h3>Juntar PDF Online</h3><p>Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.</p></a></div>
+<script>async function calc(){var fs=document.getElementById('arqs').files;if(!fs.length)return out('Selecione pelo menos uma imagem.');
+out('Gerando PDF…');var doc=await PDFLib.PDFDocument.create();
+for(var i=0;i<fs.length;i++){var bmp=await createImageBitmap(fs[i]);
+var c=document.createElement('canvas');c.width=bmp.width;c.height=bmp.height;c.getContext('2d').drawImage(bmp,0,0);
+var jpg=await new Promise(function(r){c.toBlob(function(b){b.arrayBuffer().then(r);},'image/jpeg',0.92);});
+var emb=await doc.embedJpg(jpg);var page=doc.addPage([595,842]);
+var esc=Math.min(555/emb.width,802/emb.height);var w=emb.width*esc,h=emb.height*esc;
+page.drawImage(emb,{x:(595-w)/2,y:(842-h)/2,width:w,height:h});}
+var bytes=await doc.save();var url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+out(rows([['Imagens convertidas',fs.length],['Páginas do PDF',doc.getPageCount()]])+'<p><a class="btn2" href="'+url+'" download="imagens.pdf">Baixar PDF</a></p>');}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Imagem para PDF — Converter JPG e PNG em PDF%20https://avigyani.com/calcula-facil/imagem-para-pdf.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/imagem-para-pdf.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Imagem para PDF — Converter JPG e PNG em PDF&url=https://avigyani.com/calcula-facil/imagem-para-pdf.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

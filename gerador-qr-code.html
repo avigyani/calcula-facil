@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de QR Code Grátis — Link, Texto e Wi-Fi | CalculaFácil</title>
+<meta name="description" content="Gere QR Code de link, texto, e-mail ou rede Wi-Fi grátis e baixe a imagem em PNG, sem cadastro e sem validade.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/gerador-qr-code.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Gerador de QR Code Grátis — Link, Texto e Wi-Fi">
+<meta property="og:description" content="Gere QR Code de link, texto, e-mail ou rede Wi-Fi grátis e baixe a imagem em PNG, sem cadastro e sem validade.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/gerador-qr-code.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Gerador de QR Code Grátis — Link, Texto e Wi-Fi", "url": "https://avigyani.com/calcula-facil/gerador-qr-code.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Gere QR Code de link, texto, e-mail ou rede Wi-Fi grátis e baixe a imagem em PNG, sem cadastro e sem validade."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O QR Code expira?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ele guarda a informação diretamente, sem passar por nenhum servidor, então funciona para sempre."}}, {"@type": "Question", "name": "Como gero QR Code do Wi-Fi?", "acceptedAnswer": {"@type": "Answer", "text": "Escolha o tipo Wi-Fi, informe o nome da rede (SSID) e a senha. Quem escanear com a câmera do celular conecta automaticamente."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/texto-e-utilidades.html">Texto e Utilidades</a></p>
+<h1>Gerador de QR Code Grátis — Link, Texto e Wi-Fi</h1>
+<section class="tool" aria-label="Ferramenta"><label>Tipo<select id="tipo" onchange="document.getElementById('wifi').style.display=this.value==='wifi'?'block':'none';document.getElementById('texto').style.display=this.value==='wifi'?'none':'block'"><option value="texto">Link ou texto</option><option value="wifi">Rede Wi-Fi</option></select></label>
+<div id="texto"><label>Link ou texto<input id="conteudo" placeholder="Ex.: https://exemplo.com.br"></label></div>
+<div id="wifi" style="display:none"><label>Nome da rede (SSID)<input id="ssid"></label><label>Senha do Wi-Fi<input id="wpass"></label></div>
+<button type="button" class="btn" onclick="calc()">Gerar</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Transforme um link, texto ou os dados da sua rede Wi-Fi em QR Code e baixe a imagem em PNG para imprimir ou compartilhar. O código é gerado no seu navegador e não expira — ele contém diretamente a informação, sem redirecionamento.</p><p>Para Pix, use nosso <a href="gerador-qr-code-pix.html">gerador de QR Code Pix</a>, que monta o código no padrão do Banco Central.</p>
+<h2>Como usar</h2><ol><li>Escolha o tipo: link/texto ou Wi-Fi.</li><li>Preencha os dados.</li><li>Clique em Gerar e baixe a imagem.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>O QR Code expira?</summary><p>Não. Ele guarda a informação diretamente, sem passar por nenhum servidor, então funciona para sempre.</p></details><details><summary>Como gero QR Code do Wi-Fi?</summary><p>Escolha o tipo Wi-Fi, informe o nome da rede (SSID) e a senha. Quem escanear com a câmera do celular conecta automaticamente.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="contador-de-palavras.html"><h3>Contador de Palavras e Caracteres Online</h3><p>Conte palavras, caracteres, frases e parágrafos de um texto e estime o tempo de leitura, em tempo real.</p></a><a class="card" href="gerador-de-senha.html"><h3>Gerador de Senha Segura</h3><p>Gere senhas fortes e aleatórias com letras, números e símbolos, usando o gerador criptográfico do seu navegador.</p></a><a class="card" href="conversor-de-unidades.html"><h3>Conversor de Unidades</h3><p>Converta metros, quilômetros, milhas, quilos, libras, Celsius e Fahrenheit de forma rápida e gratuita.</p></a></div>
+<script>function calc(){var conteudo=v('tipo')==='wifi'?('WIFI:T:WPA;S:'+v('ssid')+';P:'+v('wpass')+';;'):v('conteudo').trim();
+if(!conteudo||conteudo==='WIFI:T:WPA;S:;P:;;')return out('Preencha os dados do QR Code.');
+out('<div id="qrbox" role="img" aria-label="QR Code gerado"></div><button type="button" class="btn2" onclick="baixarQR()">Baixar imagem PNG</button>');
+new QRCode(document.getElementById('qrbox'),{text:conteudo,width:256,height:256,correctLevel:QRCode.CorrectLevel.M});}
+function baixarQR(){var cv=document.querySelector('#qrbox canvas'),img=document.querySelector('#qrbox img');var a=document.createElement('a');a.download='qr-code.png';a.href=cv?cv.toDataURL('image/png'):img.src;a.click();}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Gerador de QR Code Grátis — Link, Texto e Wi-Fi%20https://avigyani.com/calcula-facil/gerador-qr-code.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/gerador-qr-code.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Gerador de QR Code Grátis — Link, Texto e Wi-Fi&url=https://avigyani.com/calcula-facil/gerador-qr-code.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

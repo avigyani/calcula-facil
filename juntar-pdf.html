@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juntar PDF Online — Combinar Vários PDFs em Um Só | CalculaFácil</title>
+<meta name="description" content="Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/juntar-pdf.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Juntar PDF Online — Combinar Vários PDFs em Um Só">
+<meta property="og:description" content="Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/juntar-pdf.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Juntar PDF Online — Combinar Vários PDFs em Um Só", "url": "https://avigyani.com/calcula-facil/juntar-pdf.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Meus PDFs são enviados para a internet?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A junção acontece localmente, no seu navegador."}}, {"@type": "Question", "name": "Existe limite de arquivos ou tamanho?", "acceptedAnswer": {"@type": "Answer", "text": "Não impomos limite; o limite é a memória do seu aparelho. Para arquivos muito grandes, junte em etapas."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/imagem-e-pdf.html">Imagem e PDF</a></p>
+<h1>Juntar PDF Online — Combinar Vários PDFs em Um Só</h1>
+<section class="tool" aria-label="Ferramenta"><label>Arquivos PDF (selecione 2 ou mais)<input id="arqs" type="file" accept="application/pdf" multiple></label>
+<button type="button" class="btn" onclick="calc()">Juntar PDFs</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Selecione os PDFs que quer combinar e baixe um único arquivo com todas as páginas, na ordem em que foram selecionados. Ideal para juntar documentos, comprovantes e trabalhos antes de enviar.</p><p>Os arquivos são processados no seu navegador e não são enviados para nenhum servidor. PDFs protegidos por senha não podem ser combinados.</p>
+<h2>Como usar</h2><ol><li>Selecione dois ou mais arquivos PDF.</li><li>Confira a ordem: as páginas seguem a ordem de seleção.</li><li>Clique em Juntar e baixe o PDF final.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Meus PDFs são enviados para a internet?</summary><p>Não. A junção acontece localmente, no seu navegador.</p></details><details><summary>Existe limite de arquivos ou tamanho?</summary><p>Não impomos limite; o limite é a memória do seu aparelho. Para arquivos muito grandes, junte em etapas.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="comprimir-imagem.html"><h3>Comprimir Imagem Online</h3><p>Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.</p></a><a class="card" href="redimensionar-imagem.html"><h3>Redimensionar Imagem Online</h3><p>Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.</p></a><a class="card" href="imagem-para-pdf.html"><h3>Imagem para PDF</h3><p>Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.</p></a></div>
+<script>async function calc(){var fs=document.getElementById('arqs').files;if(fs.length<2)return out('Selecione pelo menos dois PDFs.');
+out('Juntando '+fs.length+' arquivos…');
+try{var doc=await PDFLib.PDFDocument.create();
+for(var i=0;i<fs.length;i++){var src=await PDFLib.PDFDocument.load(await fs[i].arrayBuffer());
+var pages=await doc.copyPages(src,src.getPageIndices());pages.forEach(function(p){doc.addPage(p);});}
+var bytes=await doc.save();var url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+out(rows([['Arquivos juntados',fs.length],['Páginas no PDF final',doc.getPageCount()]])+'<p><a class="btn2" href="'+url+'" download="pdf-juntado.pdf">Baixar PDF juntado</a></p>');
+}catch(e){out('Não foi possível juntar. Verifique se algum PDF está protegido por senha ou corrompido.');}}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Juntar PDF Online — Combinar Vários PDFs em Um Só%20https://avigyani.com/calcula-facil/juntar-pdf.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/juntar-pdf.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Juntar PDF Online — Combinar Vários PDFs em Um Só&url=https://avigyani.com/calcula-facil/juntar-pdf.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de Senha Segura — Forte e Aleatória | CalculaFácil</title>
+<meta name="description" content="Gere senhas fortes e aleatórias com letras, números e símbolos, usando o gerador criptográfico do seu navegador.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/gerador-de-senha.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Gerador de Senha Segura — Forte e Aleatória">
+<meta property="og:description" content="Gere senhas fortes e aleatórias com letras, números e símbolos, usando o gerador criptográfico do seu navegador.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/gerador-de-senha.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Gerador de Senha Segura — Forte e Aleatória", "url": "https://avigyani.com/calcula-facil/gerador-de-senha.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Gere senhas fortes e aleatórias com letras, números e símbolos, usando o gerador criptográfico do seu navegador."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A senha gerada fica salva em algum lugar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ela existe apenas na tela do seu aparelho. Copie e guarde em um gerenciador de senhas confiável."}}, {"@type": "Question", "name": "Qual tamanho de senha é seguro?", "acceptedAnswer": {"@type": "Answer", "text": "Com 16 caracteres misturando letras, números e símbolos, a senha é praticamente impossível de adivinhar por força bruta. Quanto maior, melhor."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/texto-e-utilidades.html">Texto e Utilidades</a></p>
+<h1>Gerador de Senha Segura — Forte e Aleatória</h1>
+<section class="tool" aria-label="Ferramenta"><label>Tamanho da senha<input id="tam" type="number" min="6" max="64" value="16"></label>
+<label class="check"><input id="mai" type="checkbox" checked> Letras maiúsculas</label>
+<label class="check"><input id="min" type="checkbox" checked> Letras minúsculas</label>
+<label class="check"><input id="num" type="checkbox" checked> Números</label>
+<label class="check"><input id="sim" type="checkbox" checked> Símbolos (!@#$%)</label>
+<button type="button" class="btn" onclick="calc()">Gerar</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Senhas longas e únicas são a melhor defesa das suas contas. Este gerador cria senhas aleatórias usando o gerador criptográfico do navegador (<code>crypto.getRandomValues</code>) — nada é enviado ou armazenado.</p><p>Recomendamos pelo menos 16 caracteres, uma senha diferente para cada serviço e, sempre que possível, a verificação em duas etapas.</p>
+<h2>Como usar</h2><ol><li>Escolha o tamanho da senha.</li><li>Marque os tipos de caracteres desejados.</li><li>Clique em Gerar e copie a senha.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>A senha gerada fica salva em algum lugar?</summary><p>Não. Ela existe apenas na tela do seu aparelho. Copie e guarde em um gerenciador de senhas confiável.</p></details><details><summary>Qual tamanho de senha é seguro?</summary><p>Com 16 caracteres misturando letras, números e símbolos, a senha é praticamente impossível de adivinhar por força bruta. Quanto maior, melhor.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="contador-de-palavras.html"><h3>Contador de Palavras e Caracteres Online</h3><p>Conte palavras, caracteres, frases e parágrafos de um texto e estime o tempo de leitura, em tempo real.</p></a><a class="card" href="conversor-de-unidades.html"><h3>Conversor de Unidades</h3><p>Converta metros, quilômetros, milhas, quilos, libras, Celsius e Fahrenheit de forma rápida e gratuita.</p></a><a class="card" href="gerador-qr-code.html"><h3>Gerador de QR Code Grátis</h3><p>Gere QR Code de link, texto, e-mail ou rede Wi-Fi grátis e baixe a imagem em PNG, sem cadastro e sem validade.</p></a></div>
+<script>function calc(){var pool='';if(document.getElementById('mai').checked)pool+='ABCDEFGHJKLMNPQRSTUVWXYZ';
+if(document.getElementById('min').checked)pool+='abcdefghijkmnpqrstuvwxyz';
+if(document.getElementById('num').checked)pool+='23456789';
+if(document.getElementById('sim').checked)pool+='!@#$%&*?';
+if(!pool)return out('Marque pelo menos um tipo de caractere.');
+var tam=Math.min(64,Math.max(6,+v('tam')||16)),arr=new Uint32Array(tam);crypto.getRandomValues(arr);
+var s='';for(var i=0;i<tam;i++)s+=pool[arr[i]%pool.length];
+out('<label>Sua senha<input id="senha" readonly value="'+s+'"></label><button type="button" class="btn2" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById(\'senha\').value)">Copiar senha</button>');}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Gerador de Senha Segura — Forte e Aleatória%20https://avigyani.com/calcula-facil/gerador-de-senha.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/gerador-de-senha.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Gerador de Senha Segura — Forte e Aleatória&url=https://avigyani.com/calcula-facil/gerador-de-senha.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

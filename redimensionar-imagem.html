@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redimensionar Imagem Online — Mudar Largura e Altura em Pixels | CalculaFácil</title>
+<meta name="description" content="Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/redimensionar-imagem.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Redimensionar Imagem Online — Mudar Largura e Altura em Pixels">
+<meta property="og:description" content="Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/redimensionar-imagem.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Redimensionar Imagem Online — Mudar Largura e Altura em Pixels", "url": "https://avigyani.com/calcula-facil/redimensionar-imagem.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Redimensionar perde qualidade?", "acceptedAnswer": {"@type": "Answer", "text": "Reduzir o tamanho mantém boa qualidade. Ampliar além do tamanho original deixa a imagem borrada, porque não há pixels novos para inventar."}}, {"@type": "Question", "name": "A imagem sai do meu aparelho?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Todo o processo acontece no seu navegador."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/imagem-e-pdf.html">Imagem e PDF</a></p>
+<h1>Redimensionar Imagem Online — Mudar Largura e Altura em Pixels</h1>
+<section class="tool" aria-label="Ferramenta"><label>Imagem<input id="arq" type="file" accept="image/*"></label>
+<label>Nova largura (px)<input id="larg" type="number" min="1" placeholder="Ex.: 1080"></label>
+<label>Nova altura (px)<input id="alt" type="number" min="1" placeholder="Ex.: 1080"></label>
+<label class="check"><input id="prop" type="checkbox" checked> Manter proporção (usar só a largura)</label>
+<button type="button" class="btn" onclick="calc()">Redimensionar</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Precisa de uma imagem em um tamanho exato — foto de perfil, banner, documento digitalizado? Informe a nova largura e altura em pixels e baixe a imagem redimensionada. Marque “manter proporção” para não deformar a foto.</p>
+<h2>Como usar</h2><ol><li>Selecione a imagem.</li><li>Digite a largura desejada (e a altura, se não for manter a proporção).</li><li>Clique em Redimensionar e baixe o resultado.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Redimensionar perde qualidade?</summary><p>Reduzir o tamanho mantém boa qualidade. Ampliar além do tamanho original deixa a imagem borrada, porque não há pixels novos para inventar.</p></details><details><summary>A imagem sai do meu aparelho?</summary><p>Não. Todo o processo acontece no seu navegador.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="comprimir-imagem.html"><h3>Comprimir Imagem Online</h3><p>Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.</p></a><a class="card" href="juntar-pdf.html"><h3>Juntar PDF Online</h3><p>Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.</p></a><a class="card" href="imagem-para-pdf.html"><h3>Imagem para PDF</h3><p>Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.</p></a></div>
+<script>function calc(){var f=document.getElementById('arq').files[0];if(!f)return out('Selecione uma imagem.');
+var img=new Image();img.onload=function(){var w=+v('larg')||img.naturalWidth,h=document.getElementById('prop').checked?Math.round(w*img.naturalHeight/img.naturalWidth):(+v('alt')||img.naturalHeight);
+var c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);
+c.toBlob(function(blob){var url=URL.createObjectURL(blob);
+out(rows([['Tamanho original',img.naturalWidth+' × '+img.naturalHeight+' px'],['Novo tamanho',w+' × '+h+' px']])+'<p><a class="btn2" href="'+url+'" download="imagem-redimensionada.png">Baixar imagem</a></p><img class="preview" src="'+url+'" alt="Pré-visualização da imagem redimensionada">');},'image/png');};
+img.src=URL.createObjectURL(f);}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Redimensionar Imagem Online — Mudar Largura e Altura em Pixels%20https://avigyani.com/calcula-facil/redimensionar-imagem.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/redimensionar-imagem.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Redimensionar Imagem Online — Mudar Largura e Altura em Pixels&url=https://avigyani.com/calcula-facil/redimensionar-imagem.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>
