@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de IMC — Índice de Massa Corporal | CalculaFácil</title>
+<meta name="description" content="Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/calculadora-imc.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Calculadora de IMC — Índice de Massa Corporal">
+<meta property="og:description" content="Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/calculadora-imc.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de IMC — Índice de Massa Corporal", "url": "https://avigyani.com/calcula-facil/calculadora-imc.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quais são as faixas do IMC?", "acceptedAnswer": {"@type": "Answer", "text": "Abaixo de 18,5: abaixo do peso. De 18,5 a 24,9: peso saudável. De 25 a 29,9: sobrepeso. A partir de 30: obesidade, em graus crescentes."}}, {"@type": "Question", "name": "IMC alto significa sempre excesso de gordura?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Pessoas com muita massa muscular podem ter IMC alto sem excesso de gordura. Por isso o IMC é só uma triagem inicial."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/calculadoras.html">Calculadoras</a></p>
+<h1>Calculadora de IMC — Índice de Massa Corporal</h1>
+<section class="tool" aria-label="Ferramenta"><label>Peso (kg)<input id="peso" inputmode="decimal" placeholder="Ex.: 70"></label>
+<label>Altura (m)<input id="alt" inputmode="decimal" placeholder="Ex.: 1,70"></label>
+<button type="button" class="btn" onclick="calc()">Calcular</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>O Índice de Massa Corporal (IMC) relaciona peso e altura e é usado como uma primeira triagem de saúde: IMC = peso ÷ (altura × altura). Exemplo: 70 kg e 1,70 m resultam em IMC de aproximadamente 24,2, dentro da faixa considerada saudável.</p><p>O IMC não distingue massa muscular de gordura e não substitui avaliação médica. Atletas, gestantes, crianças e idosos precisam de interpretações específicas.</p>
+<h2>Como usar</h2><ol><li>Digite seu peso em quilos.</li><li>Digite sua altura em metros (ex.: 1,70).</li><li>Clique em Calcular.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Quais são as faixas do IMC?</summary><p>Abaixo de 18,5: abaixo do peso. De 18,5 a 24,9: peso saudável. De 25 a 29,9: sobrepeso. A partir de 30: obesidade, em graus crescentes.</p></details><details><summary>IMC alto significa sempre excesso de gordura?</summary><p>Não. Pessoas com muita massa muscular podem ter IMC alto sem excesso de gordura. Por isso o IMC é só uma triagem inicial.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="calculadora-idade.html"><h3>Calculadora de Idade</h3><p>Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário.</p></a><a class="card" href="calculadora-porcentagem.html"><h3>Calculadora de Porcentagem</h3><p>Calcule porcentagem de um valor, desconto, aumento percentual e variação entre dois valores, com exemplos em reais.</p></a><a class="card" href="calculadora-juros-compostos.html"><h3>Calculadora de Juros Compostos</h3><p>Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês.</p></a></div>
+<script>function calc(){var p=money(v('peso')),a=money(v('alt'));if(a>3)a=a/100;if(!p||!a)return out('Informe peso e altura.');
+var imc=p/(a*a),f=imc<18.5?'Abaixo do peso':imc<25?'Peso saudável':imc<30?'Sobrepeso':imc<35?'Obesidade grau I':imc<40?'Obesidade grau II':'Obesidade grau III';
+out(rows([['Seu IMC',fmt(imc)],['Classificação (OMS)',f],['Peso para IMC entre 18,5 e 24,9',fmt(18.5*a*a)+' kg a '+fmt(24.9*a*a)+' kg']]));}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Calculadora de IMC — Índice de Massa Corporal%20https://avigyani.com/calcula-facil/calculadora-imc.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/calculadora-imc.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Calculadora de IMC — Índice de Massa Corporal&url=https://avigyani.com/calcula-facil/calculadora-imc.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

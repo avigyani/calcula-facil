@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de Idade — Anos, Meses e Dias Exatos | CalculaFácil</title>
+<meta name="description" content="Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/calculadora-idade.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Calculadora de Idade — Anos, Meses e Dias Exatos">
+<meta property="og:description" content="Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/calculadora-idade.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de Idade — Anos, Meses e Dias Exatos", "url": "https://avigyani.com/calcula-facil/calculadora-idade.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A calculadora considera anos bissextos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O cálculo usa o calendário real, incluindo 29 de fevereiro nos anos bissextos."}}, {"@type": "Question", "name": "Posso calcular a idade em uma data passada ou futura?", "acceptedAnswer": {"@type": "Answer", "text": "Nesta versão, o cálculo é feito para a data de hoje do seu aparelho. Para outra data, ajuste mentalmente a diferença ou use a contagem de dias exibida."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/calculadoras.html">Calculadoras</a></p>
+<h1>Calculadora de Idade — Anos, Meses e Dias Exatos</h1>
+<section class="tool" aria-label="Ferramenta"><label>Data de nascimento<input id="nasc" type="date"></label>
+<button type="button" class="btn" onclick="calc()">Calcular</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Informe sua data de nascimento e veja a idade exata hoje — anos, meses e dias — além do total de dias vividos e de quanto falta para o próximo aniversário. Útil para conferir idade em cadastros, concursos, matrículas e documentos.</p><p>Exemplo: quem nasceu em 15 de março de 1990 tem, em 16 de dezembro de 2026, 36 anos, 9 meses e 1 dia.</p>
+<h2>Como usar</h2><ol><li>Selecione sua data de nascimento.</li><li>Clique em Calcular para ver a idade exata.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>A calculadora considera anos bissextos?</summary><p>Sim. O cálculo usa o calendário real, incluindo 29 de fevereiro nos anos bissextos.</p></details><details><summary>Posso calcular a idade em uma data passada ou futura?</summary><p>Nesta versão, o cálculo é feito para a data de hoje do seu aparelho. Para outra data, ajuste mentalmente a diferença ou use a contagem de dias exibida.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="calculadora-porcentagem.html"><h3>Calculadora de Porcentagem</h3><p>Calcule porcentagem de um valor, desconto, aumento percentual e variação entre dois valores, com exemplos em reais.</p></a><a class="card" href="calculadora-imc.html"><h3>Calculadora de IMC</h3><p>Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde.</p></a><a class="card" href="calculadora-juros-compostos.html"><h3>Calculadora de Juros Compostos</h3><p>Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês.</p></a></div>
+<script>function calc(){var n=new Date(v('nasc')+'T12:00');if(isNaN(n))return out('Selecione a data de nascimento.');
+var h=new Date();h.setHours(12,0,0,0);if(n>h)return out('A data de nascimento está no futuro.');
+var anos=h.getFullYear()-n.getFullYear(),meses=h.getMonth()-n.getMonth(),dias=h.getDate()-n.getDate();
+if(dias<0){meses--;dias+=new Date(h.getFullYear(),h.getMonth(),0).getDate();}
+if(meses<0){anos--;meses+=12;}
+var totalDias=Math.floor((h-n)/864e5);
+var prox=new Date(h.getFullYear(),n.getMonth(),n.getDate());if(prox<=h)prox=new Date(h.getFullYear()+1,n.getMonth(),n.getDate());
+var faltam=Math.ceil((prox-h)/864e5);
+out(rows([['Idade exata',anos+' anos, '+meses+' meses e '+dias+' dias'],['Total de dias vividos',totalDias.toLocaleString('pt-BR')],['Próximo aniversário','em '+faltam+' dias ('+prox.toLocaleDateString('pt-BR')+')']]));}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Calculadora de Idade — Anos, Meses e Dias Exatos%20https://avigyani.com/calcula-facil/calculadora-idade.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/calculadora-idade.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Calculadora de Idade — Anos, Meses e Dias Exatos&url=https://avigyani.com/calcula-facil/calculadora-idade.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

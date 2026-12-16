@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de Juros Compostos — Investimento com Aportes | CalculaFácil</title>
+<meta name="description" content="Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/calculadora-juros-compostos.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Calculadora de Juros Compostos — Investimento com Aportes">
+<meta property="og:description" content="Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/calculadora-juros-compostos.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora de Juros Compostos — Investimento com Aportes", "url": "https://avigyani.com/calcula-facil/calculadora-juros-compostos.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Simule juros compostos com aporte inicial e mensal: veja o montante final, total investido e juros ganhos mês a mês."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qual a diferença entre juros simples e compostos?", "acceptedAnswer": {"@type": "Answer", "text": "Nos juros simples, a taxa incide só sobre o valor inicial. Nos compostos, incide sobre o saldo acumulado, incluindo os juros anteriores — por isso o crescimento acelera com o tempo."}}, {"@type": "Question", "name": "A simulação desconta Imposto de Renda?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É uma simulação bruta, sem impostos, taxas de administração ou inflação. Use como estimativa para comparar cenários."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/calculadoras.html">Calculadoras</a></p>
+<h1>Calculadora de Juros Compostos — Investimento com Aportes</h1>
+<section class="tool" aria-label="Ferramenta"><label>Valor inicial (R$)<input id="ini" inputmode="decimal" placeholder="Ex.: 1.000,00"></label>
+<label>Aporte mensal (R$)<input id="aporte" inputmode="decimal" placeholder="Ex.: 300,00"></label>
+<label>Taxa de juros mensal (%)<input id="taxa" inputmode="decimal" placeholder="Ex.: 0,8"></label>
+<label>Prazo (meses)<input id="meses" type="number" min="1" value="60"></label>
+<button type="button" class="btn" onclick="calc()">Calcular</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Nos juros compostos, os rendimentos de cada mês passam a render também — é o efeito “bola de neve” dos investimentos e também das dívidas. Informe o valor inicial, o aporte mensal, a taxa e o prazo para ver quanto o dinheiro pode crescer.</p><p>Exemplo: R$ 1.000,00 iniciais com aportes de R$ 300,00 por mês a 0,8% ao mês durante 5 anos viram aproximadamente R$ 24.600,00. Lembre que rentabilidade passada não garante retorno futuro e que impostos e taxas podem reduzir o resultado.</p>
+<h2>Como usar</h2><ol><li>Digite o valor inicial e o aporte mensal.</li><li>Informe a taxa de juros mensal (ex.: 0,8 para 0,8% ao mês).</li><li>Informe o prazo em meses e clique em Calcular.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Qual a diferença entre juros simples e compostos?</summary><p>Nos juros simples, a taxa incide só sobre o valor inicial. Nos compostos, incide sobre o saldo acumulado, incluindo os juros anteriores — por isso o crescimento acelera com o tempo.</p></details><details><summary>A simulação desconta Imposto de Renda?</summary><p>Não. É uma simulação bruta, sem impostos, taxas de administração ou inflação. Use como estimativa para comparar cenários.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="calculadora-idade.html"><h3>Calculadora de Idade</h3><p>Descubra sua idade exata em anos, meses e dias a partir da data de nascimento, e quantos dias faltam para o próximo aniversário.</p></a><a class="card" href="calculadora-porcentagem.html"><h3>Calculadora de Porcentagem</h3><p>Calcule porcentagem de um valor, desconto, aumento percentual e variação entre dois valores, com exemplos em reais.</p></a><a class="card" href="calculadora-imc.html"><h3>Calculadora de IMC</h3><p>Calcule seu IMC a partir de peso e altura e veja a faixa de classificação da Organização Mundial da Saúde.</p></a></div>
+<script>function calc(){var s=money(v('ini')),ap=money(v('aporte')),tx=money(v('taxa'))/100,m=Math.max(1,+v('meses')||1);
+var investido=s+ap*m;for(var i=0;i<m;i++){s=s*(1+tx)+ap;}
+out(rows([['Total investido',brl(investido)],['Juros ganhos',brl(s-investido)],['Montante final estimado',brl(s)]]));}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Calculadora de Juros Compostos — Investimento com Aportes%20https://avigyani.com/calcula-facil/calculadora-juros-compostos.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/calculadora-juros-compostos.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Calculadora de Juros Compostos — Investimento com Aportes&url=https://avigyani.com/calcula-facil/calculadora-juros-compostos.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

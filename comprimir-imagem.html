@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG | CalculaFácil</title>
+<meta name="description" content="Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.">
+<link rel="canonical" href="https://avigyani.com/calcula-facil/comprimir-imagem.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG">
+<meta property="og:description" content="Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avigyani.com/calcula-facil/comprimir-imagem.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2089759388986732" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG", "url": "https://avigyani.com/calcula-facil/comprimir-imagem.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "pt-BR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "description": "Comprima imagens JPG e PNG direto no navegador, ajustando a qualidade, sem enviar sua foto para nenhum servidor."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Minha imagem é enviada para algum servidor?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A compressão é feita localmente, no seu navegador. Nada é enviado ou armazenado."}}, {"@type": "Question", "name": "Qual qualidade devo usar?", "acceptedAnswer": {"@type": "Answer", "text": "Para fotos em sites e redes sociais, 75% a 85% é um bom equilíbrio. Para documentos e formulários com limite de tamanho, tente 60% a 70%."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Calcula<span>Fácil</span></a>
+<nav aria-label="Navegação principal"><a href="ferramentas.html">Ferramentas</a><a href="categorias/trabalho-e-salario.html">Trabalho e Salário</a><a href="categorias/calculadoras.html">Calculadoras</a><a href="categorias/imagem-e-pdf.html">Imagem e PDF</a><a href="sobre.html">Sobre</a></nav></div></header>
+<main>
+<p class="crumb"><a href="index.html">Início</a> › <a href="categorias/imagem-e-pdf.html">Imagem e PDF</a></p>
+<h1>Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG</h1>
+<section class="tool" aria-label="Ferramenta"><label>Imagem<input id="arq" type="file" accept="image/*"></label>
+<label>Qualidade: <span id="qv">80</span>%<input id="q" type="range" min="10" max="100" value="80" oninput="document.getElementById('qv').textContent=this.value"></label>
+<button type="button" class="btn" onclick="calc()">Comprimir</button>
+<div id="resultado" aria-live="polite"></div></section>
+<p>Foto pesada demais para enviar por e-mail, formulário ou site? Selecione a imagem, escolha a qualidade e baixe a versão comprimida. O processamento acontece no seu navegador, então a foto não sai do seu aparelho.</p><p>Qualidade entre 70% e 85% costuma reduzir muito o tamanho com pouca perda visível. Para PNG com transparência, a conversão para JPG remove o fundo transparente.</p>
+<h2>Como usar</h2><ol><li>Selecione a imagem do seu aparelho.</li><li>Ajuste a qualidade (menor qualidade = arquivo menor).</li><li>Clique em Comprimir e baixe o resultado.</li></ol>
+<h2>Perguntas frequentes</h2><details><summary>Minha imagem é enviada para algum servidor?</summary><p>Não. A compressão é feita localmente, no seu navegador. Nada é enviado ou armazenado.</p></details><details><summary>Qual qualidade devo usar?</summary><p>Para fotos em sites e redes sociais, 75% a 85% é um bom equilíbrio. Para documentos e formulários com limite de tamanho, tente 60% a 70%.</p></details>
+<h2>Ferramentas relacionadas</h2><div class="grid"><a class="card" href="redimensionar-imagem.html"><h3>Redimensionar Imagem Online</h3><p>Redimensione imagens para a largura e altura exatas em pixels, mantendo ou não a proporção, direto no navegador.</p></a><a class="card" href="juntar-pdf.html"><h3>Juntar PDF Online</h3><p>Junte dois ou mais arquivos PDF em um único documento, na ordem selecionada, direto no navegador e sem cadastro.</p></a><a class="card" href="imagem-para-pdf.html"><h3>Imagem para PDF</h3><p>Converta imagens JPG e PNG em um arquivo PDF, uma imagem por página, direto no navegador.</p></a></div>
+<script>function calc(){var f=document.getElementById('arq').files[0];if(!f)return out('Selecione uma imagem.');
+var img=new Image();img.onload=function(){var c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;
+c.getContext('2d').drawImage(img,0,0);c.toBlob(function(blob){var url=URL.createObjectURL(blob);
+out(rows([['Tamanho original',fmt(f.size/1024)+' KB'],['Tamanho comprimido',fmt(blob.size/1024)+' KB'],['Redução',fmt((1-blob.size/f.size)*100)+' %']])+'<p><a class="btn2" href="'+url+'" download="imagem-comprimida.jpg">Baixar imagem comprimida</a></p><img class="preview" src="'+url+'" alt="Pré-visualização da imagem comprimida">');},'image/jpeg',(+v('q'))/100);};
+img.src=URL.createObjectURL(f);}</script>
+<div class="share"><strong>Compartilhar:</strong>
+<button type="button" onclick="compartilhar()">Compartilhar</button>
+<a href="https://wa.me/?text=Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG%20https://avigyani.com/calcula-facil/comprimir-imagem.html" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://avigyani.com/calcula-facil/comprimir-imagem.html" target="_blank" rel="noopener">Facebook</a>
+<a href="https://twitter.com/intent/tweet?text=Comprimir Imagem Online — Reduzir Tamanho de Foto JPG e PNG&url=https://avigyani.com/calcula-facil/comprimir-imagem.html" target="_blank" rel="noopener">X</a></div>
+</main>
+<footer><div class="wrap"><p><strong>CalculaFácil</strong> — ferramentas gratuitas em português, direto no navegador, sem cadastro.</p>
+<p><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-e-reembolso.html">Termos e Reembolso</a><a href="perguntas-frequentes.html">Perguntas Frequentes</a></p>
+<p>Os cálculos são estimativas informativas e não substituem orientação contábil ou jurídica. © 2026 CalculaFácil.</p></div></footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>
