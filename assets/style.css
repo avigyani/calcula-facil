@@ -23,3 +23,12 @@ footer{background:#0b3d24;color:#dcebe2;padding:26px 16px;margin-top:30px}footer
 footer a{color:#ffd23f;margin-right:16px}.crumb{font-size:.92rem;color:#44564c}.crumb a{color:#0b6b3a}
 details{background:#fff;border:1px solid #dce6df;border-radius:12px;padding:12px 16px;margin:10px 0}summary{font-weight:700;cursor:pointer;color:#0b3d24}
 @media(max-width:600px){h1{font-size:1.55rem}.tool{padding:16px}}
+/* CLS fix 2026-12-16: reserve space for AdSense auto-ad units so fill/collapse does not shift content */
+html{scrollbar-gutter:stable}
+ins.adsbygoogle,.google-auto-placed{display:block;min-height:280px;margin:16px auto;max-width:100%;overflow:hidden}
+ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important;min-height:0;margin:0}
+img{max-width:100%;height:auto}
+main{min-height:60svh}
+/* Accessibility: larger touch targets for nav/footer links */
+nav a{display:inline-block;padding:10px 6px}
+footer a{display:inline-block;padding:8px 4px}
